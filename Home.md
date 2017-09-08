@@ -16,6 +16,7 @@ password:(默认空）
 use mysql
 UPDATE user SET Password=PASSWORD('123456') where USER='root';
 flush privileges;
+GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'root' WITH GRANT OPTION;
 exit
 service stop firewalld
 END
